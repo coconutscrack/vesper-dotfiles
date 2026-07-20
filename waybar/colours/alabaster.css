@@ -1,0 +1,17 @@
+@define-color bg0           #FFFDF5;
+
+@define-color fg0           #CFCBBF;
+@define-color fg1           #CFCBBF;
+@define-color red           #e5a077;
+@define-color orange        #e5a077;
+@define-color green         #85aebc;
+@define-color blue          #b9aeda;
+@define-color purple        #85aebc;
+
+@define-color text-shadow   rgba(133, 174, 188, 0.0);
+@define-color box-shadow    rgba(37, 32, 34, 0);
+@define-color white-shadow  rgba(255, 255, 255, 0.0);
+@define-color green-shadow  rgba(153, 255, 228, 0.0);
+@define-color red-shadow    rgba(255, 128, 128, 0.0);
+@define-color balanced      #CFCBBF;
+
