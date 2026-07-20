@@ -1,0 +1,98 @@
+{
+    "layer": "bottom",
+    "reload_style_on_change": true,
+    "position": "bottom",
+
+    "modules-left": [
+        "clock",
+        "hyprland/window"
+    ],
+    "modules-center": [
+        "hyprland/workspaces"
+    ],
+    "modules-right": [
+        "power-profiles-daemon",
+        "hyprland/language",
+        "backlight",
+        "network",
+        "bluetooth",
+        "battery",
+        "pulseaudio/slider"
+    ],
+
+    "clock": {
+        "tooltip": false,
+        "format": " {:%H:%M} ",
+        "format-alt": " {:%d/%m} "
+    },
+    "hyprland/window": {
+        "tooltip": false,
+        "format": "{class} - {title}",
+        "separate-outputs": true,
+        "max-length": 60
+    },
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            // "default": "●"
+            "default": ""
+        },
+        "persistent-workspaces": {
+            // "*": 5
+        }
+    },
+    "power-profiles-daemon": {
+        "format": "{icon}",
+        "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
+        "tooltip": true,
+        "format-icons": {
+            "default": "D",
+            "performance": "P",
+            "balanced": "B",
+            "power-saver": "S"
+        }
+    },
+    "hyprland/language": {
+        "format": "{shortDescription}",
+        "tooltip": false,
+        "tooltip-format": "{}"
+    },
+    "backlight": {
+        "tooltip": false,
+        "format": " {icon} ",
+        "format-icons": ["󰃞", "󰃝", "󰃟", "󰃠"]
+    },
+    "network": {
+        "tooltip": true,
+        "format-wifi": " {icon}  ",
+        "format-icons": ["󰤟", "󰤢", "󰤥"],
+        "format-ethernet": "󰈀 ", 
+        "tooltip-format": "Network: <big><b>{essid}</b></big>\nSignal strength: <b>{signaldBm}dBm ({signalStrength}%)</b>\nFrequency: <b>{frequency}MHz</b>\nInterface: <b>{ifname}</b>\nIP: <b>{ipaddr}/{cidr}</b>\nGateway: <b>{gwaddr}</b>\nNetmask: <b>{netmask}</b>", 
+        "format-linked": "󰈀 {ifname} (No IP)", 
+        "format-disconnected": " 󰤮 ", 
+        "tooltip-format-disconnected": "Disconnected", 
+        "on-click": "kitty --hold nmtui",
+        "interval": 2
+    },
+    "bluetooth": {
+        "format": "  ",
+        "format-connected": " 󰂱 ",
+        "format-off": " 󰂲 ",
+        "tooltip-format": "{controller_alias}\t{controller_address}\n\n{num_connections} connected",
+        "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{num_connections} connected\n\n{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+        "tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_address}\t{device_battery_percentage}%",
+        "on-click": "rofi-bluetooth"
+    },
+    "battery": {
+        "format-charging": " 󰂄 ",
+        "format": " {icon} ",
+        "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"] ,
+        "tooltip-format": "{capacity}%\t {timeTo}"
+    },
+    "pulseaudio/slider": {
+        "min": 0,
+        "max": 100,
+        "orientation": "horizontal"
+    }
+}
