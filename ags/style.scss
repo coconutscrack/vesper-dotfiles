@@ -49,5 +49,25 @@ window.Bar {
 }
 
 .CornerTopRight {
-  border-radius: 0 12px 0 0;
+  background: radial-gradient(
+    circle at bottom left,
+    transparent 16pt,
+    #101010 16pt
+  );
+}
+
+  .CornerBottomLeft {
+  background: radial-gradient(
+    circle at top right,
+    transparent 16pt,
+    #101010 16pt
+  );
+}
+
+.CornerBottomRight {
+  background: radial-gradient(
+    circle at top left,
+    transparent 16pt,
+    #101010 16pt
+  );
 }

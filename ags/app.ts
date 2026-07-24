@@ -5,6 +5,9 @@ import BarBottom from "./widget/BarBottom"
 import BarTop from "./widget/BarTop"
 import BarLeft from "./widget/BarLeft"
 import CornerTopLeft from "./widget/CornerTopLeft"
+import CornerTopRight from "./widget/CornerTopRight"
+import CornerBottomLeft from "./widget/CornerBottomLeft"
+import CornerBottomRight from "./widget/CornerBottomRight"
 
 app.start({
   css: style,
@@ -14,5 +17,8 @@ app.start({
     app.get_monitors().map(BarBottom)
     app.get_monitors().map(BarLeft)
     app.get_monitors().map(CornerTopLeft)
+    app.get_monitors().map(CornerTopRight)
+    app.get_monitors().map(CornerBottomLeft)
+    app.get_monitors().map(CornerBottomRight)
   },
 })
