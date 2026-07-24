@@ -1,6 +1,9 @@
 // https://gitlab.gnome.org/GNOME/gtk/-/blob/gtk-3-24/gtk/theme/Adwaita/_colors-public.scss
 $fg-color: #{"@theme_fg_color"};
 $bg-color: #{"@theme_bg_color"};
+$corner-radius: 20pt;
+$border-color: #A0A0A0;
+$border-width: 2pt;
 
 window.Bar {
   background: transparent;
@@ -10,7 +13,6 @@ window.Bar {
   > centerbox-bot {
     background: #101010;
     min-height: 8pt;
-    // border-radius: 10px;
     padding: 8pt;
   }
 
@@ -19,11 +21,15 @@ window.Bar {
     min-height: 4pt;
   }
 
-  > centerbox-v {
+  > centerbox-left {
     background: #101010;
     min-width: 4pt;
-    // border-radius: 10px;
-    // margin: 8px;
+    border-right: $border-width solid $border-color;
+  }
+
+  > centerbox-right {
+    background: #101010;
+    min-width: 4pt;
   }
 
   menubutton {
@@ -35,39 +41,39 @@ window.Bar {
 }
 
 .Corner {
-  min-width: 16pt;
-  min-height: 16pt;
+  min-width: $corner-radius;
+  min-height: $corner-radius;
   background-color: #FFFFFF;
 }
 
 .CornerTopLeft {
   background: radial-gradient(
     circle at bottom right,
-    transparent 16pt,
-    #101010 16pt
+    transparent $corner-radius,
+    #101010 $corner-radius
   );
 }
 
 .CornerTopRight {
   background: radial-gradient(
     circle at bottom left,
-    transparent 16pt,
-    #101010 16pt
+    transparent $corner-radius,
+    #101010 $corner-radius
   );
 }
 
   .CornerBottomLeft {
   background: radial-gradient(
     circle at top right,
-    transparent 16pt,
-    #101010 16pt
+    transparent $corner-radius,
+    #101010 $corner-radius
   );
 }
 
 .CornerBottomRight {
   background: radial-gradient(
     circle at top left,
-    transparent 16pt,
-    #101010 16pt
+    transparent $corner-radius,
+    #101010 $corner-radius
   );
 }

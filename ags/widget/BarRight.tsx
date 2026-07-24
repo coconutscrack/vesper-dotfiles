@@ -17,7 +17,7 @@ export default function Bar(gdkmonitor: Gdk.Monitor) {
       anchor={TOP | BOTTOM | RIGHT}
       application={app}
     >
-      <centerbox cssName="centerbox-v">
+      <centerbox cssName="centerbox-right">
         {/*<button
           $type="start"
           onClicked={() => execAsync("echo hello").then(console.log)}

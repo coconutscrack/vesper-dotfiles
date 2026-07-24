@@ -15,6 +15,8 @@ export default function Bar(gdkmonitor: Gdk.Monitor) {
       gdkmonitor={gdkmonitor}
       exclusivity={Astal.Exclusivity.EXCLUSIVE}
       anchor={TOP | LEFT | RIGHT}
+      marginLeft={20}
+      marginRight={20}
       application={app}
     >
       <centerbox cssName="centerbox-top">
