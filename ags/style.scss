@@ -1,0 +1,53 @@
+// https://gitlab.gnome.org/GNOME/gtk/-/blob/gtk-3-24/gtk/theme/Adwaita/_colors-public.scss
+$fg-color: #{"@theme_fg_color"};
+$bg-color: #{"@theme_bg_color"};
+
+window.Bar {
+  background: transparent;
+  color: $fg-color;
+  font-weight: bold;
+
+  > centerbox-bot {
+    background: #101010;
+    min-height: 8pt;
+    // border-radius: 10px;
+    padding: 8pt;
+  }
+
+  > centerbox-top {
+    background: #101010;
+    min-height: 4pt;
+  }
+
+  > centerbox-v {
+    background: #101010;
+    min-width: 4pt;
+    // border-radius: 10px;
+    // margin: 8px;
+  }
+
+  menubutton {
+    border-radius: 8px;
+    margin: 2px;
+    background: #101010;
+    color: #404040;
+  }
+}
+
+.Corner {
+  min-width: 16pt;
+  min-height: 16pt;
+  background-color: #FFFFFF;
+}
+
+.CornerTopLeft {
+  background: radial-gradient(
+    circle at bottom right,
+    transparent 16pt,
+    #101010 16pt
+  );
+}
+
+.CornerTopRight {
+  border-radius: 0 12px 0 0;
+}
