@@ -7,8 +7,8 @@ export default function CornerTopLeft(gdkmonitor: Gdk.Monitor) {
   return (
     <window
       visible
-      name="corner-top-left"
-      class="Corner CornerTopLeft"
+      name="corner-top-right"
+      class="Corner CornerTopRight"
       gdkmonitor={gdkmonitor}
       exclusivity={Astal.Exclusivity.EXCLUSIVE}
       anchor={TOP | RIGHT}
