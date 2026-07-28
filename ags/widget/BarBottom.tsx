@@ -27,7 +27,7 @@ export default function Bar(gdkmonitor: Gdk.Monitor) {
           <label label="Welcome to AGS!" />
         </button>*/}
         <box $type="center" />
-        <menubutton $type="end" hexpand halign={Gtk.Align.CENTER}>
+        <menubutton class="time" $type="start" hexpand halign={Gtk.Align.START}>
           <label label={time} />
           <popover>
             <Gtk.Calendar />

@@ -1,9 +1,9 @@
 // https://gitlab.gnome.org/GNOME/gtk/-/blob/gtk-3-24/gtk/theme/Adwaita/_colors-public.scss
 $fg-color: #{"@theme_fg_color"};
 $bg-color: #{"@theme_bg_color"};
-$corner-radius: 20pt;
-$border-color: #A0A0A0;
-$border-width: 2pt;
+$bar-bg: #101010;
+$corner-radius: 16pt;
+$bar-thickness: 8pt;
 
 window.Bar {
   background: transparent;
@@ -11,39 +11,42 @@ window.Bar {
   font-weight: bold;
 
   > centerbox-bot {
-    background: #101010;
+    background: $bar-bg;
     min-height: 8pt;
     padding: 8pt;
   }
 
   > centerbox-top {
-    background: #101010;
-    min-height: 4pt;
+    background: $bar-bg;
+    min-height: $bar-thickness;
   }
 
   > centerbox-left {
-    background: #101010;
-    min-width: 4pt;
-    border-right: $border-width solid $border-color;
+    background: $bar-bg;
+    min-width: $bar-thickness;
   }
 
   > centerbox-right {
-    background: #101010;
-    min-width: 4pt;
+    background: $bar-bg;
+    min-width: $bar-thickness;
   }
 
   menubutton {
-    border-radius: 8px;
-    margin: 2px;
+    border-radius: 8pt;
+    margin: 0;
     background: #101010;
-    color: #404040;
+    // color: #404040;
   }
+}
+
+.time {
+  color: #FFC799;
 }
 
 .Corner {
   min-width: $corner-radius;
   min-height: $corner-radius;
-  background-color: #FFFFFF;
+  background-color: #101010;
 }
 
 .CornerTopLeft {

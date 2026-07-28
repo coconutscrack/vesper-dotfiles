@@ -1,30 +1,31 @@
 @import "colours/vesper.css";
 /* @import "colours/alabaster.css"; */
 * {
-    all: unset;
-    font-family: "JetbrainsMono Nerd Font", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
-    /* font-size: 13pt; */
-    /* font-weight: bold; */
-    /* border: none; */
-    /* min-height: 0; */
+  all: unset;
+  font-family:
+    "JetbrainsMono Nerd Font", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+  /* font-size: 13pt; */
+  /* font-weight: bold; */
+  /* border: none; */
+  /* min-height: 0; */
 }
 window#waybar {
-    border-top: 0pt solid @fg1;
-    background: @bg0;
-    color: @fg0;
+  border-top: 0pt solid @fg1;
+  background: @bg0;
+  color: @fg0;
 }
 
 tooltip {
-    background: @bg0;
-    border: 1pt solid @fg1;
-    border-radius: 4pt;
-    color: @fg0;
+  background: @bg0;
+  border: 1pt solid @fg1;
+  border-radius: 4pt;
+  color: @fg0;
 }
 
 .modules-left,
 .modules-center,
 .modules-right {
-    margin: 8pt 4pt;
+  margin: 8pt 4pt;
 }
 
 #window,
@@ -33,13 +34,12 @@ tooltip {
 #network,
 #bluetooth,
 #battery,
-#power-profiles-daemon
-{
-    margin: 0 3pt;
+#power-profiles-daemon {
+  margin: 0 3pt;
 }
 
 #pulseaudio {
-	padding-right: 0;
+  padding-right: 0;
 }
 
 /* Glow on hover */
@@ -49,13 +49,12 @@ tooltip {
 #bluetooth:hover,
 #battery:hover
 /* #workspaces button.active, */
-/* #workspaces button:hover */
-{
-    color: @purple;
-    transition: all 0.2s ease-in-out;
-    text-shadow: 
-        @text-shadow 0 0 4pt,
-        @text-shadow 0 0 4pt;
+/* #workspaces button:hover */ {
+  color: @purple;
+  transition: all 0.2s ease-in-out;
+  text-shadow:
+    @text-shadow 0 0 4pt,
+    @text-shadow 0 0 4pt;
 }
 
 #clock,
@@ -63,14 +62,13 @@ tooltip {
 #backlight,
 #network,
 #bluetooth,
-#battery
-{
-    font-size: 13pt;
+#battery {
+  font-size: 13pt;
 }
 
 #window {
-    border-radius: 20px;
-    margin-right: 60pt;
+  border-radius: 20px;
+  margin-right: 60pt;
 }
 
 /* #workspaces button { */
@@ -89,118 +87,118 @@ tooltip {
 /* } */
 
 #clock {
-    color: @orange;
-    text-shadow: 
-        @clock-shadow 0 0 4pt,
-        @clock-shadow 0 0 4pt;
+  color: @orange;
+  text-shadow:
+    @clock-shadow 0 0 4pt,
+    @clock-shadow 0 0 4pt;
 }
 #workspaces {
-    min-width: 0pt;
-    font-size: 0pt;
-    padding: 3pt 4pt;
-    margin: 5pt 0;
-    border-radius: 100px;
+  min-width: 0pt;
+  font-size: 0pt;
+  padding: 3pt 4pt;
+  margin: 5pt 0;
+  border-radius: 100px;
 }
 #workspaces button {
-    border: none;
-    background: @fg1;
-    margin: 0 4pt; /* gaps between buttons */
-    border-radius: 100px;
-    transition: all 0.2s ease-in-out;
-    min-width: 16pt;
+  border: none;
+  background: @fg1;
+  margin: 0 4pt; /* gaps between buttons */
+  border-radius: 100px;
+  transition: all 0.2s ease-in-out;
+  min-width: 16pt;
 }
 #workspaces button.active {
-    background: @purple;
-    min-width: 32pt;
-    box-shadow: 0 0 3pt 3pt @box-shadow;
-    transition: all 0.2s ease-in-out;
+  background: @purple;
+  min-width: 32pt;
+  box-shadow: 0 0 3pt 3pt @box-shadow;
+  transition: all 0.2s ease-in-out;
 }
 #power-profiles-daemon {
-    border: 1pt solid @bg0;
-    border-radius: 4pt;
-    min-width: 16pt;
-    box-shadow: none;
-    transition: none;
-    font-size: 10pt;
-    min-height: 16pt;
-    margin: 0 6pt 0 6pt;
+  border: 1pt solid @bg0;
+  border-radius: 4pt;
+  min-width: 16pt;
+  box-shadow: none;
+  transition: none;
+  font-size: 10pt;
+  min-height: 16pt;
+  margin: 0 6pt 0 6pt;
 }
 #power-profiles-daemon.performance {
-    color: @red;
-    background: none;
-    border: 1pt solid @bg0;
-    text-shadow: 
-        @red-shadow 0 0 4pt,
-        @red-shadow 0 0 4pt;
+  color: @red;
+  background: none;
+  border: 1pt solid @bg0;
+  text-shadow:
+    @red-shadow 0 0 4pt,
+    @red-shadow 0 0 4pt;
 }
 #power-profiles-daemon.performance:hover {
-    border: 1pt solid @red;
-    transition: all 0.2s ease-in-out;
-    box-shadow: inset 0 0 3pt 3pt @red-shadow;
-    text-shadow: none;
-    color: @red;
-    /* background: rgba(255, 128, 128, 0.4); */
-    /* color: @bg0; */
-    /* box-shadow: 0 0 3pt 3pt rgba(255, 128, 128, 0.4); */
+  border: 1pt solid @red;
+  transition: all 0.2s ease-in-out;
+  box-shadow: inset 0 0 3pt 3pt @red-shadow;
+  text-shadow: none;
+  color: @red;
+  /* background: rgba(255, 128, 128, 0.4); */
+  /* color: @bg0; */
+  /* box-shadow: 0 0 3pt 3pt rgba(255, 128, 128, 0.4); */
 }
 #power-profiles-daemon.balanced {
-    color: @balanced;
-    background: none;
-    border: 1pt solid @bg0;
-    text-shadow: 
-        @white-shadow 0 0 4pt,
-        @white-shadow 0 0 4pt;
+  color: @balanced;
+  background: none;
+  border: 1pt solid @bg0;
+  text-shadow:
+    @white-shadow 0 0 4pt,
+    @white-shadow 0 0 4pt;
 }
 #power-profiles-daemon.balanced:hover {
-    border: 1pt solid @balanced;
-    transition: all 0.2s ease-in-out;
-    box-shadow: inset 0 0 3pt 3pt @white-shadow;
-    color: @balanced;
-    /* background: white; */
-    /* color: @bg0; */
-    /* box-shadow: 0 0 3pt 3pt rgba(255, 255, 255, 0.4); */
+  border: 1pt solid @balanced;
+  transition: all 0.2s ease-in-out;
+  box-shadow: inset 0 0 3pt 3pt @white-shadow;
+  color: @balanced;
+  /* background: white; */
+  /* color: @bg0; */
+  /* box-shadow: 0 0 3pt 3pt rgba(255, 255, 255, 0.4); */
 }
 #power-profiles-daemon.power-saver {
-    color: @green;
-    background: none;
-    border: 1pt solid @bg0;
-    text-shadow: 
-        @green-shadow 0 0 4pt,
-        @green-shadow 0 0 4pt;
+  color: @green;
+  background: none;
+  border: 1pt solid @bg0;
+  text-shadow:
+    @green-shadow 0 0 4pt,
+    @green-shadow 0 0 4pt;
 }
 #power-profiles-daemon.power-saver:hover {
-    border: 1pt solid @green;
-    transition: all 0.2s ease-in-out;
-    box-shadow: inset 0 0 3pt 3pt @green-shadow;
-    color: @green;
-    /* background: @green; */
-    /* color: @bg0; */
-    /* box-shadow: 0 0 3pt 3pt rgba(153, 255, 228, 0.4); */
+  border: 1pt solid @green;
+  transition: all 0.2s ease-in-out;
+  box-shadow: inset 0 0 3pt 3pt @green-shadow;
+  color: @green;
+  /* background: @green; */
+  /* color: @bg0; */
+  /* box-shadow: 0 0 3pt 3pt rgba(153, 255, 228, 0.4); */
 }
 #pulseaudio-slider {
-    padding: 0 8pt;
+  padding: 0 8pt;
 }
 #pulseaudio-slider slider {
-    min-height: 3pt;
-    min-width: 0px;
-    opacity: 0;
-    background-image: none;
-    border: none;
-    box-shadow: none;
+  min-height: 3pt;
+  min-width: 0px;
+  opacity: 0;
+  background-image: none;
+  border: none;
+  box-shadow: none;
 }
 #pulseaudio-slider trough {
-    min-height: 0pt;
-    min-width: 60pt;
-    border-radius: 100px;
-    background: @fg1;
-    border: none;
+  min-height: 0pt;
+  min-width: 60pt;
+  border-radius: 100px;
+  background: @fg1;
+  border: none;
 }
 #pulseaudio-slider highlight {
-    border: none;
-    min-width: 7pt;
-    border-radius: 100px;
-    background: @orange;
-    text-shadow: none; 
-    box-shadow: 0 0 3pt 3pt rgba(255, 199, 153, 0.4);
-    /* box-shadow: 0 0 3pt 3pt @box-shadow; */
+  border: none;
+  min-width: 7pt;
+  border-radius: 100px;
+  background: @orange;
+  text-shadow: none;
+  box-shadow: 0 0 3pt 3pt rgba(255, 199, 153, 0.4);
+  /* box-shadow: 0 0 3pt 3pt @box-shadow; */
 }
