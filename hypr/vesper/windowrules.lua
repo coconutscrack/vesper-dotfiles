@@ -74,6 +74,14 @@ hl.window_rule({
 	workspace = "special:scratchpad silent",
 })
 
+hl.window_rule({
+	name = "launch-notion-in-special",
+	match = {
+		class = "cohesion",
+	},
+	workspace = "special:scratchpad silent",
+})
+
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({
 --     name  = "no-anim-overlay",

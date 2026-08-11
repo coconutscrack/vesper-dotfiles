@@ -31,16 +31,15 @@ window.Bar {
     min-width: $bar-thickness;
   }
 
-  menubutton {
-    border-radius: 8pt;
-    margin: 0;
-    background: #101010;
+  // menubutton {
+  //   border-radius: 8pt;
+  //   margin: 0;
+  //   background: #101010;
     // color: #404040;
-  }
+  // }
 }
-
-.time {
-  color: #FFC799;
+menubutton.time {
+  color: #ffc799;
 }
 
 .Corner {

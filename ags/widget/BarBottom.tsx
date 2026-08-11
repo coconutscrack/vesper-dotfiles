@@ -18,18 +18,10 @@ export default function Bar(gdkmonitor: Gdk.Monitor) {
       application={app}
     >
       <centerbox cssName="centerbox-bot">
-        {/*<button
-          $type="start"
-          onClicked={() => execAsync("echo hello").then(console.log)}
-          hexpand
-          halign={Gtk.Align.CENTER}
-        >
-          <label label="Welcome to AGS!" />
-        </button>*/}
         <box $type="center" />
         <menubutton class="time" $type="start" hexpand halign={Gtk.Align.START}>
           <label label={time} />
-          <popover>
+          <popover halign={Gtk.Align.END}>
             <Gtk.Calendar />
           </popover>
         </menubutton>

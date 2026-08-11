@@ -37,7 +37,7 @@ hl.config({
 			enabled = true,
 			range = 16,
 			render_power = 4,
-			color = "#00000050",
+			color = "#00000030",
 		},
 
 		blur = {
