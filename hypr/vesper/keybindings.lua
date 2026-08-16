@@ -40,18 +40,48 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen", actio
 
 -- Reloads waybar/ags
 -- hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("pkill waybar ; waybar & disown"))
-hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("ags quit ; ags run & disown"))
+-- hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("ags quit ; ags run & disown"))
+
 -- Move focus with mainMod + vim keys
-hl.bind(mainMod .. " + h", hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + j", hl.dsp.focus({ direction = "down" }))
-hl.bind(mainMod .. " + k", hl.dsp.focus({ direction = "up" }))
-hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" }))
+-- hl.bind(mainMod .. " + h", hl.dsp.focus({ direction = "left" }))
+-- hl.bind(mainMod .. " + j", hl.dsp.focus({ direction = "down" }))
+-- hl.bind(mainMod .. " + k", hl.dsp.focus({ direction = "up" }))
+-- hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" }))
+
+-- Move focus with mainMod + vim keys. Unsets fullscreen before doing so.
+local directions = {
+	h = "left",
+	j = "down",
+	k = "up",
+	l = "right",
+}
+for key, dir in pairs(directions) do
+	hl.bind(mainMod .. " + " .. key, function()
+		local win = hl.get_active_window()
+		if win and win.fullscreen_client > 0 then
+			hl.dispatch(hl.dsp.window.fullscreen({ mode = "fullscreen", action = "unset" }))
+			hl.timer(function()
+				hl.dispatch(hl.dsp.focus({ direction = dir }))
+				if win == hl.get_active_window() then
+					hl.timer(function()
+						hl.dispatch(hl.dsp.window.fullscreen({ mode = "fullscreen", action = "set" }))
+					end, { timeout = 200, type = "oneshot" })
+				end
+			end, { timeout = 200, type = "oneshot" })
+		else
+			hl.dispatch(hl.dsp.focus({ direction = dir }))
+		end
+	end)
+end
 
 -- Move window with mainMod + vim keys
 hl.bind(mainMod .. " + ALT + h", hl.dsp.window.move({ direction = "left" }))
 hl.bind(mainMod .. " + ALT + j", hl.dsp.window.move({ direction = "down" }))
 hl.bind(mainMod .. " + ALT + k", hl.dsp.window.move({ direction = "up" }))
 hl.bind(mainMod .. " + ALT + l", hl.dsp.window.move({ direction = "right" }))
+
+-- Focus next monitor in cycle
+hl.bind("ALT + TAB", hl.dsp.focus({ monitor = "+1" }))
 
 -- Resize window with mainMod + vim keys
 hl.bind(

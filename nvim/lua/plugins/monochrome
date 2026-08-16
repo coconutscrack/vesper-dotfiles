@@ -1,0 +1,8 @@
+return {
+	"kdheepak/monochrome.nvim",
+	config = function(_, opts)
+		-- require("monochrome").setup(opts)
+		require("monochrome").colorscheme()
+    vim.opt.background = "dark"
+	end,
+}

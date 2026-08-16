@@ -82,6 +82,53 @@ hl.window_rule({
 	workspace = "special:scratchpad silent",
 })
 
+hl.window_rule({
+	name = "no-rounding-on-tiled",
+	match = {
+		float = false,
+		workspace = "r[1-10]",
+	},
+	rounding = 0,
+})
+
+hl.on("window.open", function(w)
+	local ws = w.workspace
+	if ws == nil then
+		return
+	end
+
+	local has_fullscreen = false
+	for _, window in ipairs(hl.get_workspace_windows(ws)) do
+		if window.fullscreen > 0 then
+			has_fullscreen = true
+		end
+	end
+
+	if has_fullscreen then
+		local original_name = ws.name
+
+		hl.dispatch(hl.dsp.window.move({
+			workspace = "special:pending",
+			follow = false,
+			window = "address:" .. w.address,
+		}))
+
+		local windows = hl.get_workspace_windows(ws)
+		for _, window in ipairs(windows) do
+			if window.fullscreen > 0 then
+				hl.dispatch(hl.dsp.window.fullscreen({ action = "unset", window = "address:" .. window.address }))
+			end
+		end
+
+		hl.timer(function()
+			hl.dispatch(hl.dsp.window.move({
+				window = "address:" .. w.address,
+				workspace = "name:" .. tostring(original_name),
+			}))
+		end, { timeout = 200, type = "oneshot" })
+	end
+end)
+
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({
 --     name  = "no-anim-overlay",

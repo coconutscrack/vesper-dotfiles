@@ -2,10 +2,12 @@ local colours = require("vesper/colours")
 
 hl.config({
 	general = {
-		gaps_in = 4,
-		gaps_out = 8,
+		gaps_in = 0,
+		gaps_out = 0,
+		--   gaps_in = 4,
+		-- gaps_out = 8,
 
-		border_size = 0,
+		border_size = 2,
 
 		col = {
 			active_border = colours.orange,
@@ -29,7 +31,7 @@ hl.config({
 		active_opacity = 1,
 		inactive_opacity = 1,
 
-		dim_special = 0,
+		dim_special = 0.5,
 		dim_inactive = false,
 		dim_strength = 0.2,
 

@@ -22,7 +22,7 @@ vim.opt.incsearch = true -- Show matches as you type
 
 -- Visual settings
 vim.opt.termguicolors = true -- 24-bit colours
-vim.opt.signcolumn = "yes" -- Show sign column
+vim.opt.signcolumn = "no" -- Show sign column
 vim.opt.colorcolumn = "80" -- Don't show colourcolumn (use plugin instead)
 vim.opt.showmatch = false -- Highlight matching brackets
 vim.opt.cmdheight = 1 -- Single line command line
