@@ -2,8 +2,8 @@ local colours = require("vesper/colours")
 
 hl.config({
 	general = {
-		gaps_in = 0,
-		gaps_out = 0,
+		gaps_in = 9,
+		gaps_out = 18,
 		--   gaps_in = 4,
 		-- gaps_out = 8,
 
@@ -11,7 +11,7 @@ hl.config({
 
 		col = {
 			active_border = colours.orange,
-			inactive_border = colours.gray,
+			inactive_border = colours.grey,
 		},
 
 		-- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -24,16 +24,16 @@ hl.config({
 	},
 
 	decoration = {
-		rounding = 20,
+		rounding = 0, --12,
 		rounding_power = 2,
 
 		-- Change transparency of focused and unfocused windows
 		active_opacity = 1,
 		inactive_opacity = 1,
 
-		dim_special = 0.5,
+		dim_special = 0.75,
 		dim_inactive = false,
-		dim_strength = 0.2,
+		dim_strength = 0.4,
 
 		shadow = {
 			enabled = true,
@@ -44,10 +44,11 @@ hl.config({
 
 		blur = {
 			enabled = true,
-			size = 0,
-			passes = 6,
-			brightness = 1,
-			xray = true,
+      new_optimizations = true,
+			size = 4,
+			passes = 4,
+			brightness = 1.0,
+			xray = false,
 		},
 
 		motion_blur = {

@@ -44,12 +44,24 @@ vim.api.nvim_create_autocmd("FileType", {
     "typescript",
     "typescriptreact",
     "lua",
-    "python"
+    "python",
+    "qml"
   },
   callback = function()
     vim.opt.tabstop = 2     -- Tabwidth
     vim.opt.shiftwidth = 2  -- Indent width
     vim.opt.softtabstop = 2 -- Soft tab stop not tabs on tab/backspace
+  end,
+})
+
+vim.api.nvim_create_autocmd("FileType", {
+  group = augroup,
+  pattern = {
+    "asm"
+  },
+  callback = function()
+    vim.opt.tabstop = 8     -- Tabwidth
+    vim.opt.shiftwidth = 8  -- Indent width vim.opt.softtabstop = 8 -- Soft tab stop not tabs on tab/backspace
   end,
 })
 

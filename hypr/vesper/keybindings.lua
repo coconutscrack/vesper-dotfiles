@@ -16,7 +16,7 @@ hl.bind(mainMod .. " + SHIFT + 4", hl.dsp.exec_cmd("hyprshot -m region --clipboa
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("./.config/hypr/scripts/configs.sh"))
 
 -- Rofi drun
-hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("rofi -show drun"))
+hl.bind(mainMod .. " + PERIOD", hl.dsp.exec_cmd("rofi -show drun"))
 
 -- Rofi bluetooth
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("rofi-bluetooth"))
@@ -125,14 +125,8 @@ hl.bind(
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
 for i = 1, 10 do
 	local key = i % 10 -- 10 maps to key 0
-	hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
+	hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i, on_current_monitor = false }))
 	hl.bind(mainMod .. " + ALT + " .. key, hl.dsp.window.move({ workspace = i }))
-end
-
-for i = 1, 10 do
-	local key = i % 10 -- 10 maps to key 0
-	hl.bind(mainMod .. " + CTRL + " .. key, hl.dsp.focus({ workspace = i + 10 }))
-	hl.bind(mainMod .. " + ALT + CTRL + " .. key, hl.dsp.window.move({ workspace = i + 10 }))
 end
 
 -- Example special workspace (scratchpad)
@@ -171,8 +165,8 @@ hl.bind(
 	hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"),
 	{ locked = true, repeating = true }
 )
-hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"), { locked = true, repeating = true })
-hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"), { locked = true, repeating = true })
+hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl -n2 set 5%+"), { locked = true, repeating = true })
+hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl -n2 set 5%-"), { locked = true, repeating = true })
 
 -- Requires playerctl
 hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"), { locked = true })

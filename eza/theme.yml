@@ -1,0 +1,32 @@
+filekinds:
+  normal: {foreground: "#FFFFFF"}
+  directory: {foreground: "#FFC799", is_bold: false}
+  symlink: {foreground: "#FFCFA8"}
+  executable: {foreground: "#99FFE4"}
+
+file_type:
+  image: {foreground: "#99FFE4"}
+  video: {foreground: "#FFFFFF"}
+  music: {foreground: "#FFFFFF"}
+  crypto: {foreground: "#FFFFFF"}
+  document: {foreground: "#FFFFFF"}
+  compressed: {foreground: "#FFFFFF"}
+  temp: {foreground: "#8B8B8B"}
+  compiled: {foreground: "#FFFFFF"}
+  build: {foreground: "#FFFFFF"}
+  source: {foreground: "#FFFFFF"}
+
+size:
+  number_byte: {foreground: "#A0A0A0", is_bold: false}
+  number_kilo: {foreground: "#A0A0A0", is_bold: false}
+  number_mega: {foreground: "#A0A0A0", is_bold: false}
+  number_giga: {foreground: "#A0A0A0", is_bold: false}
+  number_huge: {foreground: "#A0A0A0", is_bold: false}
+  unit_byte: {foreground: "#A0A0A0"}
+  unit_kilo: {foreground: "#A0A0A0"}
+  unit_mega: {foreground: "#A0A0A0"}
+  unit_giga: {foreground: "#A0A0A0"}
+  unit_huge: {foreground: "#A0A0A0"}
+
+date: {foreground: "#8B8B8B"}
+punctuation: {foreground: "#505050", is_bold: false}

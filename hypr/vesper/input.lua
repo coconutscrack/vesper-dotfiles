@@ -14,7 +14,7 @@ hl.config({
       clickfinger_behavior = true,
 		},
 
-		repeat_rate = 30,
+		repeat_rate = 20,
 		repeat_delay = 200,
 	},
 })

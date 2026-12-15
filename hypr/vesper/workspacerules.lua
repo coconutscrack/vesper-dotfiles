@@ -8,32 +8,33 @@ local programs = require("vesper/programs")
 -- hl.window_rule({ match = { float = false, workspace = "s[false] f[1]" }, border_size = 0 })
 -- hl.window_rule({ match = { float = false, workspace = "s[false] f[1]" }, rounding = 0 })
 
--- hl.workspace_rule({
--- 	workspace = "r[1-10] w[t]",
--- 	-- monitor = "eDP-1",
---   no_rounding = true,
--- })
+hl.workspace_rule({
+	workspace = "1",
+	monitor = "eDP-1",
+	default = true,
+})
 
--- hl.workspace_rule({
--- 	workspace = "r[11-20]",
--- 	monitor = "HDMI-A-1",
--- })
+for i = 2, 10 do
+	hl.workspace_rule({
+		workspace = tostring(i),
+		monitor = "HDMI-A-1",
+		default = i == 2,
+	})
+end
 
 hl.workspace_rule({
 	workspace = "special:terminal",
 	layout = "scrolling",
-	on_created_empty = programs.terminal,
-	gaps_out = 64,
+	gaps_out = 36,
 	gaps_in = 16,
-  border_size = 0,
-
+	-- border_size = 0,
 })
 
 hl.workspace_rule({
 	workspace = "special:scratchpad",
 	layout = "scrolling",
-	on_created_empty = programs.musicPlayer,
+	-- on_created_empty = programs.musicPlayer,
 	gaps_out = 64,
 	gaps_in = 16,
-  border_size = 0,
+	-- border_size = 0,
 })
