@@ -5,3 +5,7 @@ command = "qmlls6"
 name = "qml"
 indent = { tab-width = 2, unit = "\t" }
 
+[[language]]
+name = "cpp"
+formatter = { command = "clang-format" }
+indent = { tab-width = 4, unit = "\t" }

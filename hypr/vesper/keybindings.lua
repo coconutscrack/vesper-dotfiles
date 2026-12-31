@@ -12,23 +12,14 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(programs.browser))
 -- Screenshot a region
 hl.bind(mainMod .. " + SHIFT + 4", hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
 
--- Configs script
-hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("./.config/hypr/scripts/configs.sh"))
-
--- Rofi drun
-hl.bind(mainMod .. " + PERIOD", hl.dsp.exec_cmd("rofi -show drun"))
-
--- Rofi bluetooth
-hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("rofi-bluetooth"))
-
 -- Move workspace to eDP-1
 hl.bind(mainMod .. " + CTRL + M", hl.dsp.workspace.move({ monitor = "+1" }))
 
 -- closeWindowBind:set_enabled(false)
-hl.bind(
-	mainMod .. " + BACKSPACE",
-	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
-)
+-- hl.bind(
+-- 	mainMod .. " + BACKSPACE",
+-- 	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
+-- )
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(programs.fileManager))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(programs.musicPlayer))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
@@ -173,3 +164,6 @@ hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"), { locked = true })
 hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
+
+-- Gemini Speak to Window
+hl.bind("ALT + SHIFT + D", hl.dsp.exec_cmd("gemini-desktop --start-dictation"))

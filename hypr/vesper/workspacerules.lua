@@ -25,8 +25,8 @@ end
 hl.workspace_rule({
 	workspace = "special:terminal",
 	layout = "scrolling",
-	gaps_out = 36,
-	gaps_in = 16,
+	gaps_out = 24,
+	gaps_in = 12,
 	-- border_size = 0,
 })
 
@@ -35,6 +35,6 @@ hl.workspace_rule({
 	layout = "scrolling",
 	-- on_created_empty = programs.musicPlayer,
 	gaps_out = 64,
-	gaps_in = 16,
+	gaps_in = 12,
 	-- border_size = 0,
 })

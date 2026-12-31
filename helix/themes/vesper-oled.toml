@@ -1,0 +1,20 @@
+inherits = "vesper"
+
+"ui.background" = { bg = "#000000", fg = "#FFFFFF" }
+
+"ui.statusline" = { bg = "#000000" }
+"ui.statusline.inactive" = { bg = "#000000" }
+
+"ui.popup" = { bg = "#000000" }
+"ui.help" = { fg = "#FFC799", bg = "#000000" }
+"ui.menu" = { fg = "#FFFFFF", bg = "#000000" }
+"ui.virtual.jump-label" = { fg = "#FF8080", modifiers = ["bold"] }
+
+"ui.bufferline.background" = { bg = "#000000" }
+"ui.bufferline" = { fg = "#8b8b8b" }
+"ui.bufferline.active" = { fg = "#FFC799" }
+
+"ui.text.directory" = {}
+
+[palette]
+black = "#000000"

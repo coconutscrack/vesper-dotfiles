@@ -3,7 +3,7 @@
 # : App {{{
 
 [app]
-overall = { bg = "#101010" }
+overall = { bg = "#000000" }
 
 # : }}}
 
@@ -28,9 +28,9 @@ marker_selected = { fg = "#FFC799", bg = "#FFC799" }
 marker_symbol   = "│"
 
 # Count
-count_copied   = { fg = "#101010", bg = "#99FFE4" }
-count_cut      = { fg = "#101010", bg = "#FF8080" }
-count_selected = { fg = "#101010", bg = "#FFC799" }
+count_copied   = { fg = "#000000", bg = "#99FFE4" }
+count_cut      = { fg = "#000000", bg = "#FF8080" }
+count_selected = { fg = "#000000", bg = "#FFC799" }
 
 # Border
 border_symbol = "│"
@@ -45,8 +45,8 @@ syntect_theme = ""
 # : Tabs {{{
 
 [tabs]
-active   = { fg = "#FFC799", bg = "#101010" }
-inactive = { fg = "#8B8B8B", bg = "#101010" }
+active   = { fg = "#FFC799", bg = "#000000" }
+inactive = { fg = "#8B8B8B", bg = "#000000" }
 
 # Separator
 sep_inner = { open = "", close = "" }
@@ -58,16 +58,16 @@ sep_outer = { open = "", close = "" }
 # : Mode {{{
 
 [mode]
-normal_main = { fg = "#FFC799", bg = "#101010" }   # mode name (bottom left) and position (bottom right): coloured text, no highlight
-normal_alt  = { fg = "#FFC799", bg = "#101010" }
+normal_main = { fg = "#FFC799", bg = "#000000" }   # mode name (bottom left) and position (bottom right): coloured text, no highlight
+normal_alt  = { fg = "#FFC799", bg = "#000000" }
 
 # Select mode
-select_main = { fg = "#FF8080", bg = "#101010" }
-select_alt  = { fg = "#FF8080", bg = "#101010" }
+select_main = { fg = "#FF8080", bg = "#000000" }
+select_alt  = { fg = "#FF8080", bg = "#000000" }
 
 # Unset mode
-unset_main = { fg = "#99FFE4", bg = "#101010" }
-unset_alt  = { fg = "#99FFE4", bg = "#101010" }
+unset_main = { fg = "#99FFE4", bg = "#000000" }
+unset_alt  = { fg = "#99FFE4", bg = "#000000" }
 
 # : }}}
 
@@ -86,7 +86,7 @@ padding = { open = "█", close = "█" }
 # : Status bar {{{
 
 [status]
-overall   = { bg = "#101010" }
+overall   = { bg = "#000000" }
 sep_left  = { open = "", close = "" }
 sep_right = { open = "", close = "" }
 
@@ -110,7 +110,7 @@ progress_error  = { fg = "#FF8080", bg = "#1C1C1C" }
 [which]
 border          = { fg = "#8B8B8B" }
 cols            = 3
-mask            = { bg = "#101010" }
+mask            = { bg = "#000000" }
 cand            = { fg = "#FFC799" }
 rest            = { fg = "#8B8B8B" }
 desc            = { fg = "#FFFFFF" }

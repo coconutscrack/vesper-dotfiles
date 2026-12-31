@@ -1,4 +1,4 @@
-theme = "vesper_flat"
+theme = "vesper-oled"
 
 [editor]
 line-number = "relative"
@@ -10,7 +10,7 @@ bufferline = "never"
 # color-modes = true
 indent-heuristic = "hybrid"
 end-of-line-diagnostics = "disable"
-auto-pairs = false
+auto-pairs = true
 
 [editor.statusline]
 left = ["mode", "spinner", "version-control"]

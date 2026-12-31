@@ -1,4 +1,4 @@
-local eDPscale = 1.2
+local eDPscale = 1.8
 local HDMIscale = 1.0
 
 hl.monitor({
@@ -10,9 +10,11 @@ hl.monitor({
 
 hl.monitor({
 	output = "eDP-1",
-	mode = "1920x1080@144",
+	mode = "2880x1800@120",
 	position = "0x0",
 	scale = eDPscale,
+	vrr = 1,
+	bitdepth = 10,
 })
 
 hl.monitor({

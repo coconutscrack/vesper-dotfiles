@@ -2,10 +2,8 @@ local colours = require("vesper/colours")
 
 hl.config({
 	general = {
-		gaps_in = 9,
-		gaps_out = 18,
-		--   gaps_in = 4,
-		-- gaps_out = 8,
+		gaps_in = 6,
+		gaps_out = 12,
 
 		border_size = 2,
 
@@ -36,14 +34,14 @@ hl.config({
 		dim_strength = 0.4,
 
 		shadow = {
-			enabled = true,
+			enabled = false,
 			range = 16,
 			render_power = 4,
 			color = "#00000030",
 		},
 
 		blur = {
-			enabled = true,
+			enabled = false,
       new_optimizations = true,
 			size = 4,
 			passes = 4,
@@ -52,13 +50,13 @@ hl.config({
 		},
 
 		motion_blur = {
-			enabled = true,
+			enabled = false,
 			samples = 7,
 		},
 	},
 
 	animations = {
-		enabled = true,
+		enabled = false,
 	},
 })
 
